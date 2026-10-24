@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 151｜Naive Flat Hand Drawing: rethinks a photo and keeps only its most characterful part, redrawn as a naive flat character illustration with simplified geometric shapes, irregular organic colour blocks and a few hand-drawn doodle lines, slightly crooked, hesitant outlines and no perspective, gradients or shading, in a bright limited palette of 3–6 colours from the photo such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink or coffee brown, as a small focal point in very large whitespace with relaxed, rounded hand lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-151 or asks for naive flat illustration, flat character drawing or playful hand-drawn doodle art from a photo.",
+  "short_description": "稚拙扁平手绘志：用平涂色块和歪歪的手绘线，把照片最有性格的部分画成童趣小图",
+  "zh-CN": {
+    "name": "稚拙扁平手绘志",
+    "tagline": "用平涂色块和歪歪扭扭的手绘线，只画出照片里最有性格的那一部分。",
+    "look": "主体不必画完整，只强化最有性格、最好认的部分，用高度概括的几何形、不规则的有机色块和极少的手绘线条重新塑造。全部平涂，没有透视、渐变、阴影和写实体积；轮廓可以轻微歪斜、迟疑、粗细不均，带着故意留下的不完美，但版面仍然有设计秩序。颜色从照片挑 3–6 种，提亮成奶油白、晴空蓝、湖水青、嫩绿、暖黄、珊瑚红、柔粉、咖啡棕这类明快色。主体小，留白极大；几句圆润、略歪的手写字顺着留白或动作方向放进画里。",
+    "traits": [
+      "稚拙扁平手绘",
+      "自然不规则线条",
+      "简洁色块",
+      "源图关系",
+      "巨大留白"
+    ],
+    "good": [
+      "有性格、有表情的人或动物：大笑的孩子、打哈欠的狗、戴帽子的老人",
+      "形状有趣的物件：一双雨靴、一辆小摩托、一个冰淇淋",
+      "想做成头像、贴纸、童趣海报或品牌吉祥物草图的照片"
+    ],
+    "poor": [
+      "需要写实还原或看清细节的人像、产品和建筑",
+      "希望完整保留场景和所有人物的大合影",
+      "想要渐变、阴影、莫兰迪灰调、荧光或糖果色的效果"
+    ]
+  },
+  "en": {
+    "name": "Naive Flat Hand Drawing",
+    "tagline": "Draws only the most characterful part of your photo in flat colour blocks and wobbly hand-drawn lines.",
+    "look": "The subject need not be complete; only its most characterful, recognisable part is kept and reshaped with highly simplified geometric shapes, irregular organic colour blocks and very few hand-drawn lines. Everything is flat, with no perspective, gradients, shadows or realistic volume; outlines can be slightly crooked, hesitant and uneven, with deliberate imperfection, while the layout keeps a clear design order. Three to six colours from the photo are brightened into cheerful tones such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink and coffee brown. The subject is small in very large whitespace, and a few rounded, slightly tilted handwritten words follow the space or the direction of movement.",
+    "traits": [
+      "Naive flat hand drawing",
+      "Natural irregular lines",
+      "Simple colour blocks",
+      "Relationships from the photo",
+      "Vast whitespace"
+    ],
+    "good": [
+      "People or animals with character and expression: a laughing child, a yawning dog, an old man in a hat",
+      "Objects with fun shapes: a pair of rain boots, a small scooter, an ice cream",
+      "Photos for an avatar, stickers, a playful poster or a brand mascot sketch"
+    ],
+    "poor": [
+      "Portraits, products or buildings that need realistic rendering or fine detail",
+      "Large group photos that should keep the whole scene and everyone in it",
+      "Requests for gradients, shadows, muted greyish tones, neon or candy colours"
+    ]
+  },
+  "ja": {
+    "name": "素朴なフラット手描き",
+    "tagline": "平塗りの色面とゆがんだ手描きの線で、写真のいちばん個性的な部分だけを描きます。",
+    "look": "主役を全部描く必要はなく、いちばん個性があり見分けやすい部分だけを残し、大きく簡略化した幾何の形、不規則な有機的色面、ごくわずかな手描きの線で描き直します。すべて平塗りで、遠近、グラデーション、影、写実的な立体感はありません。輪郭は少し傾いたり、ためらったり、太さが不揃いだったりと、わざと残した不完全さがありますが、画面にはデザインとしての秩序があります。色は写真から 3〜6 色を選び、クリーム、晴れた空の青、湖の青緑、若草色、暖かい黄、コーラルレッド、柔らかなピンク、コーヒーブラウンのような明るい色にします。主役は小さく余白はとても大きく、丸みのある少し傾いた手書きの言葉を、余白や動きの向きに沿って置きます。",
+    "traits": [
+      "素朴なフラット手描き",
+      "自然で不規則な線",
+      "シンプルな色面",
+      "写真の関係性",
+      "とても大きな余白"
+    ],
+    "good": [
+      "個性や表情のある人や動物：大笑いする子ども、あくびする犬、帽子をかぶったおじいさん",
+      "形がおもしろい物：長靴、小さなスクーター、アイスクリーム",
+      "アイコン、ステッカー、遊び心のあるポスター、ブランドのマスコット案にしたい写真"
+    ],
+    "poor": [
+      "写実的な再現や細部が必要な人物写真、商品、建物",
+      "場面全体と全員を残したい大人数の集合写真",
+      "グラデーション、影、くすんだグレー調、蛍光色やキャンディカラーを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "소박한 플랫 손그림",
+    "tagline": "평면 색면과 삐뚤빼뚤한 손그림 선으로 사진에서 가장 개성 있는 부분만 그립니다.",
+    "look": "주인공을 다 그릴 필요는 없고, 가장 개성 있고 알아보기 쉬운 부분만 남겨 크게 단순화한 기하 형태, 불규칙한 유기적 색면, 아주 적은 손그림 선으로 다시 만듭니다. 모두 평면으로 칠하며 원근, 그러데이션, 그림자, 사실적인 입체감은 없습니다. 윤곽은 살짝 기울고 머뭇거리며 굵기가 고르지 않은, 일부러 남긴 불완전함이 있지만 화면에는 디자인의 질서가 있습니다. 색은 사진에서 3~6가지를 골라 크림색, 맑은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄 레드, 연분홍, 커피 브라운 같은 밝은 색으로 바꿉니다. 주인공은 작고 여백은 아주 넓으며, 동글동글하고 살짝 기운 손글씨 몇 마디를 여백이나 움직임 방향을 따라 넣습니다.",
+    "traits": [
+      "소박한 플랫 손그림",
+      "자연스럽고 불규칙한 선",
+      "간결한 색면",
+      "사진 속 관계",
+      "거대한 여백"
+    ],
+    "good": [
+      "개성과 표정이 있는 사람이나 동물: 깔깔 웃는 아이, 하품하는 강아지, 모자 쓴 할아버지",
+      "모양이 재미있는 물건: 장화 한 켤레, 작은 스쿠터, 아이스크림",
+      "프로필 사진, 스티커, 발랄한 포스터, 브랜드 마스코트 시안으로 만들고 싶은 사진"
+    ],
+    "poor": [
+      "사실적인 재현이나 세부가 필요한 인물 사진, 제품, 건물",
+      "장면 전체와 모든 사람을 남겨야 하는 대규모 단체 사진",
+      "그러데이션, 그림자, 탁한 회색 톤, 형광색이나 사탕색을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "رسم يدوي فطري مسطح",
+    "tagline": "يرسم أكثر جزء مميز في صورتك فقط، بكتل لونية مسطّحة وخطوط يدوية متمايلة.",
+    "look": "لا يلزم أن يكون العنصر كاملاً؛ لا يبقى إلا أكثر أجزائه تميّزاً وسهولة في التعرّف، ويُعاد تشكيله بأشكال هندسية شديدة التبسيط وكتل لونية عضوية غير منتظمة وخطوط يدوية قليلة جداً. كل شيء مسطّح بلا منظور ولا تدرّجات ولا ظلال ولا حجم واقعي؛ وقد تكون الخطوط الخارجية مائلة قليلاً ومترددة وغير متساوية، بنقص مقصود، بينما يحافظ التصميم على نظام واضح. تُختار من الصورة ثلاثة إلى ستة ألوان وتُفتَّح إلى درجات مبهجة كالكريمي والأزرق السماوي وأخضر البحيرة والأخضر الطري والأصفر الدافئ والأحمر المرجاني والوردي الناعم والبني القهوي. العنصر صغير في فراغ واسع جداً، وتتبع بضع كلمات مكتوبة بخط يد مستدير مائل قليلاً الفراغَ أو اتجاه الحركة.",
+    "traits": [
+      "رسم يدوي فطري مسطّح",
+      "خطوط طبيعية غير منتظمة",
+      "كتل لونية بسيطة",
+      "علاقات من الصورة",
+      "فراغ واسع جداً"
+    ],
+    "good": [
+      "أشخاص أو حيوانات لها شخصية وتعبير: طفل يضحك، كلب يتثاءب، رجل مسن يعتمر قبعة",
+      "أشياء بأشكال طريفة: حذاء مطر، دراجة نارية صغيرة، مثلجات",
+      "صور لصورة شخصية أو ملصقات أو ملصق مرح أو مسودة شخصية تعبيرية لعلامة تجارية"
+    ],
+    "poor": [
+      "صور شخصية أو منتجات أو مبانٍ تحتاج إلى تمثيل واقعي أو تفاصيل دقيقة",
+      "صور جماعية كبيرة يجب أن يبقى فيها المشهد كاملاً وكل الأشخاص",
+      "طلب تدرّجات أو ظلال أو درجات رمادية باهتة أو ألوان فسفورية أو حلوى"
+    ]
+  }
+}
