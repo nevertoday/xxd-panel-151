@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 151｜Naive Flat Hand Drawing: rethinks a photo and keeps only its most characterful part, redrawn as a naive flat character illustration with simplified geometric shapes, irregular organic colour blocks and a few hand-drawn doodle lines, slightly crooked, hesitant outlines and no perspective, gradients or shading, in a bright limited palette of 3–6 colours from the photo such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink or coffee brown, as a small focal point in very large whitespace with relaxed, rounded hand lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-151 or asks for naive flat illustration, flat character drawing or playful hand-drawn doodle art from a photo.",
-  "short_description": "稚拙扁平手绘志：用平涂色块和歪歪的手绘线，把照片最有性格的部分画成童趣小图",
+  "short_description": "鲜亮软色块·稚拙扁平手绘·热饮外带杯：用平涂色块和歪歪的手绘线，把照片最有性格的部分画成童趣小图",
   "zh-CN": {
-    "name": "稚拙扁平手绘志",
+    "name": "鲜亮软色块·稚拙扁平手绘·热饮外带杯",
+    "old_name": "稚拙扁平手绘志",
+    "open": "像孩子出门玩回来，拿彩笔在白纸角上随手画下来的念想。整片风景缩成一小团软色块，旁边歪着写上两三行字。",
+    "points": [
+      {
+        "title": "拽猫撞上小爱心",
+        "text": "橘猫自拍那张，黑跑车换成圆角的浅青块和小橘点。头顶飘着浅青爱心，写着「近到可以做梦了」。猫斜着眼伸着前腿，配上爱心和软色块，炫车架势立马泄了气。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "船底借来一口蓝",
+        "text": "俯拍双船那张，天蓝是从深湖水里借来的，沿着船底边抹开几笔，平涂的色块不带渐变，留着歪扭的毛边。右边的「慢慢来」也跟着泛蓝，白纸立刻就有了水面。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "图形只占较小面积，其余大胆留空，可偏心或悬置。短句顺着留白或边缘放，靠疏密拉出空间感，画面才轻快。",
+    "trick_prompt": "奶油白底扁平手绘，图形占较小面积并留空；取原图3–6种明快色平涂，无阴影，留白或边缘配手写短句。",
+    "when": "背景太杂但主角清楚的照片：斜眼的猫、湖面上的小船、一簇红草莓，或者铁塔。",
     "tagline": "用平涂色块和歪歪扭扭的手绘线，只画出照片里最有性格的那一部分。",
     "look": "主体不必画完整，只强化最有性格、最好认的部分，用高度概括的几何形、不规则的有机色块和极少的手绘线条重新塑造。全部平涂，没有透视、渐变、阴影和写实体积；轮廓可以轻微歪斜、迟疑、粗细不均，带着故意留下的不完美，但版面仍然有设计秩序。颜色从照片挑 3–6 种，提亮成奶油白、晴空蓝、湖水青、嫩绿、暖黄、珊瑚红、柔粉、咖啡棕这类明快色。主体小，留白极大；几句圆润、略歪的手写字顺着留白或动作方向放进画里。",
     "traits": [
