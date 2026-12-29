@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 151｜Naive Flat Hand Drawing: rethinks a photo and keeps only its most characterful part, redrawn as a naive flat character illustration with simplified geometric shapes, irregular organic colour blocks and a few hand-drawn doodle lines, slightly crooked, hesitant outlines and no perspective, gradients or shading, in a bright limited palette of 3–6 colours from the photo such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink or coffee brown, as a small focal point in very large whitespace with relaxed, rounded hand lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-151 or asks for naive flat illustration, flat character drawing or playful hand-drawn doodle art from a photo.",
+  "skill_description": "XXD Panel 151｜Bright Soft Shapes · Naive Flat Drawing · Takeaway Coffee Cup: rethinks a photo and keeps only its most characterful part, redrawn as a naive flat character illustration with simplified geometric shapes, irregular organic colour blocks and a few hand-drawn doodle lines, slightly crooked, hesitant outlines and no perspective, gradients or shading, in a bright limited palette of 3–6 colours from the photo such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink or coffee brown, as a small focal point in very large whitespace with relaxed, rounded hand lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-151 or asks for naive flat illustration, flat character drawing or playful hand-drawn doodle art from a photo. Formerly Naive Flat Hand Drawing.",
   "short_description": "鲜亮软色块·稚拙扁平手绘·热饮外带杯：用平涂色块和歪歪的手绘线，把照片最有性格的部分画成童趣小图",
   "zh-CN": {
     "name": "鲜亮软色块·稚拙扁平手绘·热饮外带杯",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Naive Flat Hand Drawing",
+    "name": "Bright Soft Shapes · Naive Flat Drawing · Takeaway Coffee Cup",
+    "old_name": "Naive Flat Hand Drawing",
+    "open": "It feels like a child, just back from playing outside, quickly sketched a little thought in the corner of a sheet of white paper. The whole landscape shrinks to a small cluster of soft colour shapes, with two or three crooked lines of writing beside it.",
+    "points": [
+      {
+        "title": "A cheeky cat meets a little heart",
+        "text": "In the orange cat selfie, the black car becomes a rounded pale teal shape and a small orange dot. A pale teal heart floats above the cat, with “close enough to dream.” written just below it. The cat reaches out a front leg and gives a sideways look; beside the heart and soft shapes, its proud pose suddenly feels much less grand.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "Borrowing a little blue from the lake",
+        "text": "In the overhead view of two boats, a light blue borrowed from the deep lake is brushed in a few strokes along the boats' undersides. The flat colour has no gradient, and its edges stay crooked and ragged. “take your time.” on the right turns blue too, and suddenly the white page feels like water.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Keep the graphic small and leave the rest boldly empty; it can sit off-centre or seem to float. Set a short phrase along the open space or an edge. The shift from open space to denser details gives the image room to breathe and keeps it light.",
+    "trick_prompt": "Creamy white background, flat hand-drawn illustration, small graphic with generous empty space; use 3–6 bright colours from the original image in flat fills, no shadows, with a short handwritten phrase in the negative space or along an edge.",
+    "when": "Try this with a photo that has a busy background but a clear subject: a sideways-glancing cat, a small boat on a lake, a cluster of red strawberries, or the Eiffel Tower.",
     "tagline": "Draws only the most characterful part of your photo in flat colour blocks and wobbly hand-drawn lines.",
     "look": "The subject need not be complete; only its most characterful, recognisable part is kept and reshaped with highly simplified geometric shapes, irregular organic colour blocks and very few hand-drawn lines. Everything is flat, with no perspective, gradients, shadows or realistic volume; outlines can be slightly crooked, hesitant and uneven, with deliberate imperfection, while the layout keeps a clear design order. Three to six colours from the photo are brightened into cheerful tones such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink and coffee brown. The subject is small in very large whitespace, and a few rounded, slightly tilted handwritten words follow the space or the direction of movement.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "素朴なフラット手描き",
-    "tagline": "平塗りの色面とゆがんだ手描きの線で、写真のいちばん個性的な部分だけを描きます。",
+    "name": "明るい柔らか色面・素朴な平面手描き・持ち帰りホットカップ",
+    "old_name": "素朴なフラット手描き",
+    "open": "子どもが外で遊んで帰ってきて、白い紙の隅に色鉛筆で思いついたことをさらっと描いたようです。風景はやわらかな色面の小さなかたまりにまとまり、そのそばに少し傾いた文字が2、3行添えられています。",
+    "points": [
+      {
+        "title": "猫のドヤ顔に小さなハート",
+        "text": "オレンジ色の猫が自撮りしている絵です。黒いスポーツカーは、角の丸い淡い青緑の形と小さなオレンジ色の点に置き換わっています。猫の頭の上には淡い青緑のハートが浮かび、「close enough to dream.」と書かれています。猫は目を細め、前足を伸ばしています。ハートとやわらかな色面が組み合わさることで、車を見せつけるようなポーズもすっかり力が抜けています。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "船の下に広がる青",
+        "text": "湖を上から見た、2艘の船の絵です。空色は深い湖の色から借りて、船底に沿って青を数筆、さっと塗り広げてあります。平らな色面にはグラデーションがなく、縁は少しいびつです。右側の「take your time.」も青みを帯び、白い紙がたちまち水面のように感じられます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "図形は小さめに置き、まわりには思い切って余白を残します。中心から少しずらしたり、浮かせたりしても大丈夫です。短い言葉を余白や縁に沿わせ、要素の密度に差をつけると、空間が生まれて画面が軽やかになります。",
+    "trick_prompt": "クリーム色の背景、平面的な手描き。図形は小さめに置いて余白を残す。元画像から明るい色を3〜6色選び、影をつけずに平塗りする。余白か縁に手描きの短い言葉を添える。",
+    "when": "背景がごちゃついていても、主役がはっきりしている写真に向いています。目を細めた猫、湖に浮かぶ小舟、赤いいちごのひと房、またはエッフェル塔などです。",
+    "tagline": "平塗りの色面とゆらぐ手描きの線で、写真の中からいちばん個性のある部分だけを描きます。",
     "look": "主役を全部描く必要はなく、いちばん個性があり見分けやすい部分だけを残し、大きく簡略化した幾何の形、不規則な有機的色面、ごくわずかな手描きの線で描き直します。すべて平塗りで、遠近、グラデーション、影、写実的な立体感はありません。輪郭は少し傾いたり、ためらったり、太さが不揃いだったりと、わざと残した不完全さがありますが、画面にはデザインとしての秩序があります。色は写真から 3〜6 色を選び、クリーム、晴れた空の青、湖の青緑、若草色、暖かい黄、コーラルレッド、柔らかなピンク、コーヒーブラウンのような明るい色にします。主役は小さく余白はとても大きく、丸みのある少し傾いた手書きの言葉を、余白や動きの向きに沿って置きます。",
     "traits": [
-      "素朴なフラット手描き",
+      "素朴な平面イラスト",
       "自然で不規則な線",
       "シンプルな色面",
-      "写真の関係性",
-      "とても大きな余白"
+      "元写真との関係",
+      "大きな余白"
     ],
     "good": [
       "個性や表情のある人や動物：大笑いする子ども、あくびする犬、帽子をかぶったおじいさん",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "소박한 플랫 손그림",
-    "tagline": "평면 색면과 삐뚤빼뚤한 손그림 선으로 사진에서 가장 개성 있는 부분만 그립니다.",
+    "name": "밝고 둥근 색면 · 서툰 평면 손그림 · 테이크아웃 핫음료 컵",
+    "old_name": "소박한 플랫 손그림",
+    "open": "아이가 밖에서 놀다 돌아와 흰 종이 모서리에 색연필로 문득 그린 생각 같아요. 풍경은 부드러운 색면 한 덩이로 줄이고, 옆에는 비스듬한 글씨로 두세 줄을 적어요.",
+    "points": [
+      {
+        "title": "도도한 고양이와 작은 하트",
+        "text": "주황색 고양이가 셀카를 찍는 그림이에요. 검은 스포츠카는 모서리가 둥근 연한 청록색 면과 작은 주황색 점으로 바뀌었어요. 머리 위에는 연한 청록색 하트가 떠 있고 'close enough to dream.'이라고 적혀 있어요. 고양이는 눈을 가늘게 뜨고 앞발을 카메라 쪽으로 쭉 내밀었어요. 하트와 부드러운 색면이 더해지니 차를 뽐내던 분위기가 금세 누그러져요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "배 밑에 번진 파랑",
+        "text": "위에서 두 척의 배를 내려다본 그림이에요. 짙은 호수의 색을 닮은 하늘색을 골라 배 밑을 따라 몇 번 쓱 발랐어요. 평면 채색한 색면에는 그라데이션이 없고, 삐뚤빼뚤한 가장자리도 그대로 남았어요. 오른쪽의 'take your time.' 글씨까지 푸르스름해지니, 흰 종이가 금세 수면처럼 보여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "그림은 작은 면적에 두고 나머지는 과감하게 비워요. 한쪽으로 치우치거나 떠 있는 듯 놓아도 좋아요. 짧은 문구를 여백이나 가장자리에 놓으면, 요소의 간격과 밀도만으로 공간감이 생겨 그림이 가벼워져요.",
+    "trick_prompt": "크림색 바탕의 평면 손그림, 그림은 작은 면적만 차지하고 넓은 여백 남기기; 원본 사진에서 3–6가지 밝은 색을 골라 평면 채색, 그림자 없이, 여백이나 가장자리에 손글씨 짧은 문구 배치.",
+    "when": "배경은 복잡해도 주인공이 또렷한 사진에 써 보세요. 눈을 가늘게 뜬 고양이, 호수 위의 작은 배, 빨간 딸기 한 줌, 또는 에펠탑 같은 사진이 잘 어울려요.",
+    "tagline": "평면 색면과 삐뚤빼뚤한 손그림 선으로 사진에서 가장 개성 있는 부분만 그려요.",
     "look": "주인공을 다 그릴 필요는 없고, 가장 개성 있고 알아보기 쉬운 부분만 남겨 크게 단순화한 기하 형태, 불규칙한 유기적 색면, 아주 적은 손그림 선으로 다시 만듭니다. 모두 평면으로 칠하며 원근, 그러데이션, 그림자, 사실적인 입체감은 없습니다. 윤곽은 살짝 기울고 머뭇거리며 굵기가 고르지 않은, 일부러 남긴 불완전함이 있지만 화면에는 디자인의 질서가 있습니다. 색은 사진에서 3~6가지를 골라 크림색, 맑은 하늘색, 호수 청록, 연두, 따뜻한 노랑, 코랄 레드, 연분홍, 커피 브라운 같은 밝은 색으로 바꿉니다. 주인공은 작고 여백은 아주 넓으며, 동글동글하고 살짝 기운 손글씨 몇 마디를 여백이나 움직임 방향을 따라 넣습니다.",
     "traits": [
-      "소박한 플랫 손그림",
-      "자연스럽고 불규칙한 선",
+      "어린아이 같은 평면 손그림",
+      "자연스러운 불규칙 선",
       "간결한 색면",
-      "사진 속 관계",
-      "거대한 여백"
+      "원본 사진 속 요소의 관계",
+      "넓은 여백"
     ],
     "good": [
       "개성과 표정이 있는 사람이나 동물: 깔깔 웃는 아이, 하품하는 강아지, 모자 쓴 할아버지",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "رسم يدوي فطري مسطح",
-    "tagline": "يرسم أكثر جزء مميز في صورتك فقط، بكتل لونية مسطّحة وخطوط يدوية متمايلة.",
+    "name": "كتل لونية ناعمة زاهية · رسم مسطح طفولي · كوب قهوة سفري",
+    "old_name": "رسم يدوي فطري مسطح",
+    "open": "كأن طفلاً عاد من نزهة ورسم بقلم تلوين خاطراً مرّ بباله على طرف ورقة بيضاء. ينكمش المشهد كله إلى كتلة صغيرة من الألوان الناعمة، وبجانبها سطران أو ثلاثة بخط مائل.",
+    "points": [
+      {
+        "title": "قط مشاكس وقلب صغير",
+        "text": "في صورة القط البرتقالي وهو يلتقط صورة لنفسه، تحلّ مساحة مستديرة بلون أخضر مزرق فاتح ونقطة برتقالية صغيرة محل السيارة السوداء. يطفو قلب أخضر مزرق فاتح فوق رأسه، وتحته عبارة «close enough to dream.» يمد القط ساقه الأمامية وينظر نظرة جانبية بعينين نصف مغمضتين؛ ومع القلب والألوان الناعمة تفقد وضعية التباهي بالسيارة هيبتها فوراً.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "زرقة مستعارة تحت القاربين",
+        "text": "في صورة القاربين من الأعلى، يأتي الأزرق السماوي مستعاراً من مياه البحيرة الداكنة. تظهر بضعة خطوط زرقاء مسطحة بمحاذاة أسفل القاربين، بلا تدرج وبحواف متعرجة. حتى عبارة «take your time.» على اليمين تميل إلى الأزرق، فيبدو الورق الأبيض كأنه سطح ماء.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "اجعل الشكل يشغل مساحة صغيرة واترك حوله فراغاً واسعاً، ويمكن وضعه بعيداً عن المركز أو كأنه معلّق. ضع عبارة قصيرة بمحاذاة الفراغ أو الحافة؛ فتباعد العناصر وتقاربها يصنعان إحساساً بالمساحة ويمنحان الصورة خفة.",
+    "trick_prompt": "رسم يدوي مسطح على خلفية بيضاء كريمية؛ اجعل الأشكال تشغل مساحة صغيرة واترك فراغاً واسعاً. استخدم 3–6 ألوان مشرقة مأخوذة من الصورة الأصلية، بتلوين مسطح بلا ظلال، وأضف عبارة يدوية قصيرة في الفراغ أو قرب الحافة.",
+    "when": "صور خلفيتها مزدحمة لكن موضوعها واضح: قط ينظر بعينين مائلتين، قارب صغير على البحيرة، عنقود من الفراولة الحمراء، أو برج إيفل.",
+    "tagline": "يرسم أبرز ما في الصورة بكتل لونية مسطّحة وخطوط يدوية متعرّجة.",
     "look": "لا يلزم أن يكون العنصر كاملاً؛ لا يبقى إلا أكثر أجزائه تميّزاً وسهولة في التعرّف، ويُعاد تشكيله بأشكال هندسية شديدة التبسيط وكتل لونية عضوية غير منتظمة وخطوط يدوية قليلة جداً. كل شيء مسطّح بلا منظور ولا تدرّجات ولا ظلال ولا حجم واقعي؛ وقد تكون الخطوط الخارجية مائلة قليلاً ومترددة وغير متساوية، بنقص مقصود، بينما يحافظ التصميم على نظام واضح. تُختار من الصورة ثلاثة إلى ستة ألوان وتُفتَّح إلى درجات مبهجة كالكريمي والأزرق السماوي وأخضر البحيرة والأخضر الطري والأصفر الدافئ والأحمر المرجاني والوردي الناعم والبني القهوي. العنصر صغير في فراغ واسع جداً، وتتبع بضع كلمات مكتوبة بخط يد مستدير مائل قليلاً الفراغَ أو اتجاه الحركة.",
     "traits": [
-      "رسم يدوي فطري مسطّح",
+      "رسم يدوي مسطّح ببساطة طفولية",
       "خطوط طبيعية غير منتظمة",
       "كتل لونية بسيطة",
-      "علاقات من الصورة",
-      "فراغ واسع جداً"
+      "علاقات مستمدة من الصورة الأصلية",
+      "مساحات بيضاء واسعة"
     ],
     "good": [
       "أشخاص أو حيوانات لها شخصية وتعبير: طفل يضحك، كلب يتثاءب، رجل مسن يعتمر قبعة",

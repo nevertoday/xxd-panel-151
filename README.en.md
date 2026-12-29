@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 151｜Naive Flat Hand Drawing
+# XXD Panel 151｜Bright Soft Shapes · Naive Flat Drawing · Takeaway Coffee Cup
 
 **Draws only the most characterful part of your photo in flat colour blocks and wobbly hand-drawn lines.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It feels like a child, just back from playing outside, quickly sketched a little thought in the corner of a sheet of white paper. The whole landscape shrinks to a small cluster of soft colour shapes, with two or three crooked lines of writing beside it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A cheeky cat meets a little heart"><br><strong>A cheeky cat meets a little heart</strong><br>In the orange cat selfie, the black car becomes a rounded pale teal shape and a small orange dot. A pale teal heart floats above the cat, with “close enough to dream.” written just below it. The cat reaches out a front leg and gives a sideways look; beside the heart and soft shapes, its proud pose suddenly feels much less grand.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Borrowing a little blue from the lake"><br><strong>Borrowing a little blue from the lake</strong><br>In the overhead view of two boats, a light blue borrowed from the deep lake is brushed in a few strokes along the boats' undersides. The flat colour has no gradient, and its edges stay crooked and ragged. “take your time.” on the right turns blue too, and suddenly the white page feels like water.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the graphic small and leave the rest boldly empty; it can sit off-centre or seem to float. Set a short phrase along the open space or an edge. The shift from open space to denser details gives the image room to breathe and keeps it light.
+
+Copy this line:
+
+> Creamy white background, flat hand-drawn illustration, small graphic with generous empty space; use 3–6 bright colours from the original image in flat fills, no shadows, with a short handwritten phrase in the negative space or along an edge.
+
+**When to use it:** Try this with a photo that has a busy background but a clear subject: a sideways-glancing cat, a small boat on a lake, a cluster of red strawberries, or the Eiffel Tower.
+
+**Formerly:** Naive Flat Hand Drawing<br>**Keywords:** Naive flat hand drawing · Natural irregular lines · Simple colour blocks · Relationships from the photo · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 151 prompt.
 
-- **What it looks like:** The subject need not be complete; only its most characterful, recognisable part is kept and reshaped with highly simplified geometric shapes, irregular organic colour blocks and very few hand-drawn lines. Everything is flat, with no perspective, gradients, shadows or realistic volume; outlines can be slightly crooked, hesitant and uneven, with deliberate imperfection, while the layout keeps a clear design order. Three to six colours from the photo are brightened into cheerful tones such as cream, sky blue, lake teal, fresh green, warm yellow, coral, soft pink and coffee brown. The subject is small in very large whitespace, and a few rounded, slightly tilted handwritten words follow the space or the direction of movement.
-- **Keywords:** Naive flat hand drawing · Natural irregular lines · Simple colour blocks · Relationships from the photo · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
